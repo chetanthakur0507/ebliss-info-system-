@@ -38,7 +38,7 @@ export type ProductItem = {
 
 export const navItems = [
   { label: "Home", href: "/" },
-  { label: "Solutions", href: "/solutions" },
+  { label: "Solution", href: "/solutions" },
   { label: "Categories", href: "/categories" },
   { label: "Products", href: "/products" },
   { label: "Brands", href: "/brands" },
